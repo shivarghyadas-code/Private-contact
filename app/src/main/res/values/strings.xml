@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Private Contacts</string>
+    <string name="wa_listener">Private Contacts – save WhatsApp messages</string>
+</resources>
